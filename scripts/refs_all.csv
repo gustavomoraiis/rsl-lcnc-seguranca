@@ -1,0 +1,395 @@
+seed,n,year,doi,text,key
+IEEE-013,1,2023,,"2023 Low-code development platform market report MarketsandMarkets, Tech. Rep.",ref1
+IEEE-013,2,2019,,"Rymer 2019 The forrester wave: Low-code development platforms Forrester Research, Tech. Rep.",ref2
+IEEE-013,3,2023,,2023 Occupational outlook handbook: Software developers U.S. Bureau of Labor Statistics,ref3
+IEEE-013,4,,10.1145/3104028,,ref4
+IEEE-013,5,,10.1007/s12599-021-00726-8,,ref5
+IEEE-013,6,2020,,Sahay 2020 Supporting the understanding of low-code platforms Proc. 46th Euromicro Conf.,ref6
+IEEE-013,7,2023,,"2023 Magic quadrant for enterprise low-code application platforms Gartner Research, Tech. Rep.",ref7
+IEEE-013,8,,10.1186/s42467-020-00005-4,,ref8
+IEEE-013,9,2024,,Wang 2024 Large language models for code: A survey ACM Computing Surveys,ref9
+IEEE-013,10,2024,,"2024 Oracle Corporation, Oracle APEX Documentation Release 24.1",ref10
+IEEE-013,11,2024,,"2024 Oracle Corporation, Oracle APEX Documentation Release 24.1",ref11
+IEEE-013,12,2019,,"Vincent 2019 Magic quadrant for enterprise low-code application platforms Gartner, Tech. Rep.",ref12
+IEEE-013,13,,10.1109/mc.1987.1663532,,ref13
+IEEE-013,14,,10.1007/s10270-021-00964-0,,ref14
+IEEE-013,15,2025,,Martins Evaluating low-code development platforms using MULTIMOORA Proc. ICSE-SEIP 2025,ref15
+IEEE-013,16,2007,,"Kitchenham 2007 Guidelines for performing systematic literature reviews in software engineering Keele University, EBSE Technical Report",ref16
+IEEE-013,17,,10.1007/978-3-642-29044-2,,ref17
+IEEE-013,18,,10.18653/v1/d18-1425,,ref18
+IEEE-013,19,2025,,Benchmark Team 2025 BIRD-interact: Multi-turn interactions for text-to-SQL Proc. EMNLP 2025,ref19
+IEEE-013,20,2022,,Rajkumar 2022 Evaluating the text-to-sql capabilities of large language models arXiv preprint,ref20
+IEEE-013,21,2025,10.1145/3764113,Wang 2025 Large language models for code: A survey ACM Computing Surveys,ref21
+IEEE-013,22,2023,,Alamin 2023 Empirical study on code generation with 11 ms IEEE Software,ref22
+IEEE-013,23,2023,,Chen 2023 Natural language to sql: A survey IEEE Trans. Knowledge and Data Engineering,ref23
+IEEE-013,24,2025,,"2025 2025 GenAI code security report Veracode Inc., Tech. Rep.",ref24
+IEEE-013,25,,10.1016/j.ifacol.2019.10.060,,ref25
+IEEE-013,26,1988,,Cohen 1988 Statistical Power Analysis for the Behavioral Sciences,ref26
+IEEE-013,27,2025,,Perez Prompt injection: Parameterized attacks on large language models Proc. USENIX Security 2025,ref27
+IEEE-013,28,2024,,Foundation 2024 OWASP top ten 2024 Open Web Application Security Project,ref28
+IEEE-013,29,2024,,"Rymer 2024 The forrester wave: Low-code development platforms Forrester Research, Q2",ref29
+IEEE-013,30,1988,10.1016/s0166-4115(08)62386-9,Hart 1988 Development of NASA-TLX: Results of empirical and theoretical research Advances in Psychology. NorthHolland,ref30
+IEEE-013,31,,10.5948/upo9781614440260.011,,ref31
+IEEE-013,32,2024,,"2024 Oracle Corporation, Oracle Database Select AI Documentation",ref32
+IEEE-013,33,2024,,"Using Select AI with Oracle APEX, Oracle Corporation, 2024, oracle Database 23ai Documentation",ref33
+IEEE-013,34,2021,,Porter 2021 Comparing oracle apex to traditional web development Zirous,ref34
+IEEE-031,1,2017,,"Peterson 2017 The CEO of GitHub, which caters to coders, thinks automation will bring an end to traditional software programming Business Insider",ref1
+IEEE-031,2,2023,,Davenport 2023 MISQE insight: On the inevitability of citizen development MIS Quart. Executive,ref2
+IEEE-031,3,2023,,Viljoen 2023 Fostering scalable citizen development in organizations: Towards a guiding framework Proc. Amer. Conf. Inf. Syst.,ref3
+IEEE-031,4,,10.1111/isj.12117,,ref4
+IEEE-031,5,,10.1007/s12599-021-00726-8,,ref5
+IEEE-031,6,,10.1111/isj.70001,,ref6
+IEEE-031,7,,10.17705/2msqe.00076,,ref7
+IEEE-031,8,2021,,Hintsch 2021 Low-code development platform usage: Towards bringing citizen development and enterprise IT into harmony Proc. Australas. Conf. Inf. Syst. (ACIS),ref8
+IEEE-031,9,,10.1109/tr.2023.3295009,,ref9
+IEEE-031,10,2023,,Hatter 2023 The privacy and security risks of citizen development Technology First,ref10
+IEEE-031,11,,10.1145/3652620.3688335,,ref11
+IEEE-031,12,,10.1145/3475716.3475782,,ref12
+IEEE-031,13,,10.1109/ms.2016.68,,ref13
+IEEE-031,14,,10.1016/j.infsof.2021.106700,,ref14
+IEEE-031,15,2017,,Yin 2017 Case Study Research and Applications: Design and Methods,ref15
+IEEE-040,1,2007,,Adelstein 2007 Linux System Administration,ref1
+IEEE-040,2,,10.1109/2.402081,,ref2
+IEEE-040,3,2018,,Nemeth 2018 UNIXand Linux System Administration Handbook,ref3
+IEEE-040,4,,10.1145/3664476.3670929,,ref4
+IEEE-040,5,2025,,Hochstein 2025 Ansible,ref5
+IEEE-040,6,,10.1007/978-3-031-16947-2_1,,ref6
+IEEE-040,7,,10.1145/3592813.3592929,,ref7
+IEEE-040,8,,10.3390/a16020108,,ref8
+IEEE-040,9,2022,,McFeetors 2022 Rapid Product Development With n8n,ref9
+IEEE-040,10,2025,,2025 n8n.io - AI workflow automation tool.,ref10
+IEEE-040,11,2025,,"2025 Zapier: Automate AI workflows, agents, and apps.",ref11
+IEEE-040,12,2025,,2025 Make | AI work flow auto mation software & tools.,ref12
+IEEE-090,1,,10.30574/ijsra.2023.10.1.0845,,ref1
+IEEE-090,2,,10.30574/ijsra.2025.14.2.0449,,ref2
+IEEE-090,3,2023,10.1016/j.inffus.2023.101896,"Díaz-Rodríguez 2023 Connecting the dots in trustworthy artificial intelligence: from AI principles, ethics, and key requirements to responsible AI systems and regulation",ref3
+IEEE-090,4,,10.17762/ijritcc.v10i11.11038,,ref4
+IEEE-090,5,2023,,Solanke 2023 Governance and Integration of Low-Code/No-Code Platforms in Enterprise IT: Bridging Citizen Development and Traditional Software Engineering,ref5
+IEEE-090,6,,10.52783/jes.8316,,ref6
+IEEE-090,7,,10.24251/hicss.2022.831,,ref7
+IEEE-090,8,2023,,Boppana 2023 Automation Using Power Platform ESP International Journal of Advancements in Computational Technology (ESP-IJACT),ref8
+IEEE-090,9,2020,,"Arrieta 2020 Explainable Artificial Intelligence (XAI): Concepts, taxonomies, opportunities and challenges toward responsible AI Information fusion",ref9
+IEEE-090,10,2022,,Lu 2022 Responsible-AI-by-Design: a Pattern Collection for Designing Responsible AI Systems,ref10
+IEEE-090,11,2022,,Lu 2022 Responsible AI Pattern Catalogue: A collection of best practices for AI governance and engineering,ref11
+IEEE-090,12,2023,,Harbi 2023 Responsible design patterns for machine learning pipelines,ref12
+IEEE-090,13,,10.17705/2msqe.00097,,ref13
+IEEE-090,14,,10.24251/hicss.2024.069,,ref14
+IEEE-090,15,2021,,Carroll 2021 The Importance of Citizen Development for Digital Transformation Cutter IT Journal,ref15
+IEEE-090,16,2024,,Gücük 2024 Empowering Citizen Developers: The Crucial Role of Effective Governance,ref16
+IEEE-090,17,2024,,Cherukuri 2024 Modernizing Public Services: Leveraging the Microsoft Tech Stack in Digital Transformation,ref17
+IEEE-090,18,,10.1080/02681102.2022.2046533,,ref18
+IEEE-090,19,,10.11648/j.se.20231001.12,,ref19
+IEEE-090,20,,10.3390/encyclopedia5010036,,ref20
+IEEE-108,1,2021,,Yan 2021 The impacts of Low/No-Code development on digital transformation and software development CoRR,ref1
+IEEE-108,2,,10.1016/j.eng.2020.07.007,,ref2
+IEEE-108,3,,10.1525/gp.2021.27353,,ref3
+IEEE-108,4,,10.1109/mitp.2022.3189880,,ref4
+IEEE-108,5,2024,,Beyond 2024 Beyond the Hype: The Truth About Low-Code and No-Code Platforms,ref5
+IEEE-108,6,,10.1145/3592813.3592929,,ref6
+IEEE-108,7,,10.69554/xlsz2195,,ref7
+IEEE-108,8,,10.22214/ijraset.2021.39328,,ref8
+IEEE-108,9,,10.1007/978-3-031-16947-2_1,,ref9
+IEEE-108,10,2023,,"Paulsen 2023 The “Good Enough” Tsunami: The Disruptive Potential of Low-code and No-code: A multiple case-study on scope, trends, and implications",ref10
+IEEE-108,11,2024,,Onoufriou 2024 Safety risks and security threats in low-code software development,ref11
+IEEE-108,12,2019,,Oladele 2019 13 Challenges Causing Software Project Delays,ref12
+IEEE-108,13,2023,,"Nelimarkka 2023 Emerging low-code/no-code paradigm: Evaluating adoption, opportunities, and cyber security challenges in the infor- mation technology sector",ref13
+IEEE-108,14,2023,,2023 No Code / Low Code vs. Custom Traditional Development,ref14
+IEEE-108,15,2024,,2024 Low-Code vs. No-Code App Development Microsoft Power Apps,ref15
+IEEE-108,16,2023,,Lourenço 2023 You are doing it wrong: On vulnerabilities in low code development platforms Iscte-iul.pt,ref16
+IEEE-108,17,2023,,"Kirvan 2023 What is citizen development, and what is a citizen developer?",ref17
+IEEE-108,18,2021,,Kirvan 2021 What are Low-Code and No-Code Development Platforms?,ref18
+IEEE-108,19,2022,,Kermanchi 2022 Developer Experience in Low-Code Versus Traditional Development Platforms - A Comparative Experiment,ref19
+IEEE-108,20,2024,,Keith 2024 Exploring the Impact of Low-Code and No-Code on Traditional Software Developers,ref20
+IEEE-108,21,,10.1109/access.2023.3258539,,ref21
+IEEE-108,22,2024,,Jyoti 2024 The Rise of Low-Code/No-Code in DevOps - DevOps.com,ref22
+IEEE-108,23,,10.1109/iceta57911.2022.9974697,,ref23
+IEEE-108,24,2021,,Jacobs 2021 Demand for applications is far exceeding IT capacity.,ref24
+IEEE-108,25,2024,,2024 What is digital transformation?,ref25
+IEEE-108,26,,10.24251/hicss.2023.746,,ref26
+IEEE-108,27,,10.3390/app132413078,,ref27
+IEEE-108,28,2022,,DeLisi 2022 Gartner Forecasts Worldwide Low-Code Development Technologies Market to Grow 20% in 2023,ref28
+IEEE-108,29,2024,,Brosnan 2024 Exploring the Nature of Risk in Digital Transformation: A Problematisation Perspective of Low-Code/ No-Code Platform Risk,ref29
+IEEE-108,30,2024,,Brañas 2024 Low Code vs No Code Platforms: Benefits and Differences | Qflow,ref30
+IEEE-108,31,2024,,Shangavie 2024 Role of Quality Assurance in LowCode/NoCode Projects,ref31
+IEEE-109,1,,10.3906/elk-1910-44,,ref1
+IEEE-109,2,,10.1109/wconf58270.2023.10234969,,ref2
+IEEE-109,3,,10.1109/acit-csii-bcd.2016.023,,ref3
+IEEE-109,4,,10.1007/s10270-024-01211-y,,ref4
+IEEE-109,5,,10.1016/j.cl.2017.11.003,,ref5
+IEEE-109,6,,10.1109/fit57066.2022.00067,,ref6
+IEEE-109,7,,10.1145/3136014.3136021,,ref7
+IEEE-109,8,,10.3390/encyclopedia5010036,,ref8
+IEEE-109,9,,10.3390/e25060888,,ref9
+IEEE-109,10,,10.3390/electronics13040767,,ref10
+IEEE-109,11,,10.18421/tem131-76,,ref11
+IEEE-109,12,,10.1016/j.autcon.2023.104909,,ref12
+IEEE-109,13,,10.17705/2msqe.00104,,ref13
+IEEE-109,14,2023,,Davenport 2023 MISQE insight: On the inevitability of citizen development MIS Quart. Executive,ref14
+IEEE-109,15,,10.3389/fdata.2024.1386720,,ref15
+IEEE-109,16,,10.1145/3643690.3648236,,ref16
+IEEE-109,17,2016,,Livraghi 2016 Automatic generation of web CRUD applications,ref17
+IEEE-109,18,,10.3390/computers9030056,,ref18
+IEEE-109,19,,,Ražinskas MDA approach for laravel framework code generation from UML diagrams Proc. CEUR Workshop,ref19
+IEEE-109,20,,10.1109/access.2022.3141702,,ref20
+IEEE-109,21,2017,,Hippchen 2017 Designing microservice-based applications by using a domain-driven design approach Int. J. Adv. Softw.,ref21
+IEEE-109,22,,10.1109/memstech49584.2020.9109514,,ref22
+IEEE-109,23,2024,,"Samant 2024 Microservices in the cloud: Enabling scalability, flexibility, and rapid deployment J. Adv. Res. Eng. Technol.",ref23
+IEEE-109,24,,10.1109/access.2023.3305687,,ref24
+IEEE-109,25,,10.1016/j.jss.2021.111014,,ref25
+IEEE-109,26,,10.1109/access.2021.3057582,,ref26
+IEEE-109,27,,10.1109/massw.2019.00035,,ref27
+IEEE-109,28,2025,,2025 Developer Survey,ref28
+IEEE-109,29,,10.3390/app12136737,,ref29
+IEEE-109,30,2018,,Dunka 2018 Simplifying web application development using MEAN stack technologies Int. J. Latest Res. Eng. Technol.,ref30
+IEEE-109,31,,10.1016/j.promfg.2020.10.153,,ref31
+IEEE-109,32,,10.51219/jaimld/yash-jani/206,,ref32
+IEEE-109,33,2024,,Martnez 2024 Enhancing reliability through effective system monitoring Eigenpub Rev. Sci. Technol.,ref33
+IEEE-109,34,,10.1016/j.jss.2023.111906,,ref34
+IEEE-178,1,,10.1287/isre.1100.0322,,ref1
+IEEE-178,2,2014,,Richardson 2014 New Development Platforms Emerge for Customer-Facing Applications,ref2
+IEEE-178,3,,10.1063/5.0042213,,ref3
+IEEE-178,4,,10.1109/models-c53483.2021.00016,,ref4
+IEEE-178,5,,10.1109/msr52588.2021.00018,,ref5
+IEEE-178,6,,10.1007/s12599-021-00726-8,,ref6
+IEEE-178,7,,10.1108/jstpm-06-2021-0084,,ref7
+IEEE-178,8,,10.1145/3417990.3420195,,ref8
+IEEE-178,9,,10.1109/access.2022.3227093,,ref9
+IEEE-178,10,,,Prinz Low-code development platforms: A literature review Proc. AMCIS,ref10
+IEEE-178,11,2020,,Vincent 2020 Magic quadrant for enterprise low-code application platforms,ref11
+IEEE-178,12,,10.1109/cbi54897.2022.00028,,ref12
+IEEE-178,13,,10.33436/v31i3y202110,,ref13
+IEEE-178,14,,10.1007/978-3-030-85874-2_36,,ref14
+IEEE-178,15,,10.17705/1jais.00323,,ref15
+IEEE-178,16,,10.1016/j.im.2013.03.003,,ref16
+IEEE-178,17,2018,,Kobus 2018 Lean management in IT organizations: A ranking-type Delphi study of implementation success factors J. Inf. Technol. Theory Appl.,ref17
+IEEE-178,18,,,Kobus Ranking-type Delphi studies in IS research: Step-by-step guide and analytical extension Proc. 9th IADIS Int. Conf. Inf. Syst.,ref18
+IEEE-178,19,,10.1016/j.jsis.2018.12.003,,ref19
+IEEE-178,20,,,Li ICT-enabled job crafting: How business unit developers use low-code development platforms to craft jobs Proc. ICIS,ref20
+IEEE-178,21,2017,,Rymer 2017 The Forrester Wave: Low-Code Development Platforms for AD&D,ref21
+IEEE-178,22,,,Käss Low code development platform adoption: A research model Proc. ACIS,ref22
+IEEE-178,23,,,Iho Supporting knowledge integration with low-code development platforms Proc. ECIS,ref23
+IEEE-178,24,,10.1145/3417990.3420210,,ref24
+IEEE-178,25,,10.1145/3417990.3420202,,ref25
+IEEE-178,26,,10.48009/2_iis_2018_132-139,,ref26
+IEEE-178,27,,10.1145/3417990.3420197,,ref27
+IEEE-178,28,,10.3390/fi13100249,,ref28
+IEEE-178,29,,10.1007/978-3-030-89159-6_14,,ref29
+IEEE-178,30,,10.1504/ijacmsd.2008.020487,,ref30
+IEEE-178,31,,,Wulf Platform-as-a-service post-adoption by large-scale organizations: A research model design Proc. ECIS,ref31
+IEEE-178,32,,,Prinz Two perspectives of low-code development platform challenges: An exploratory study Proc. PACIS,ref32
+IEEE-178,33,,10.1016/j.ijinfomgt.2013.01.006,,ref33
+IEEE-178,34,,10.3390/app10010012,,ref34
+IEEE-178,35,,10.1145/3475716.3475782,,ref35
+IEEE-178,36,1994,,Sumner 1994 The impact of CASE: Can it achieve critical success factors? J. Syst. Manag.,ref36
+IEEE-178,37,,10.1177/001872676501800103,,ref37
+IEEE-178,38,1990,,"Depietro 1990 The context for change: Organization, technology and environment Process. Technol. Innov.",ref38
+IEEE-178,39,,10.1016/j.ijinfomgt.2014.04.006,,ref39
+IEEE-178,40,,10.2307/30036550,,ref40
+IEEE-178,41,2017,,Strasser 2017 Delphi method variants in information systems research: Taxonomy development and application Electron. J. Bus. Res. Methods,ref41
+IEEE-178,42,,10.1111/j.1540-5915.1997.tb01330.x,,ref42
+IEEE-178,43,,10.1016/j.im.2003.11.002,,ref43
+IEEE-178,44,2014,,Yin 2014 Case Study Research: Design and Methods,ref44
+IEEE-178,45,,10.1108/01443570210414329,,ref45
+IEEE-178,46,,10.1007/s10664-008-9102-8,,ref46
+IEEE-178,47,,10.1080/09537325.2018.1521956,,ref47
+IEEE-178,48,2004,,Cohen 2004 What’s your preference? Asking survey respondents about their preferences creates new scaling decisions Mark. Res.,ref48
+IEEE-178,49,,10.1016/j.infoandorg.2011.07.001,,ref49
+IEEE-178,50,,10.1109/access.2021.3112112,,ref50
+IEEE-178,51,,10.1007/978-3-658-18387-5_52-2,,ref51
+IEEE-178,52,,10.1016/j.ijresmar.2012.10.002,,ref52
+IEEE-178,53,,10.1007/978-3-658-01928-0_7,,ref53
+IEEE-178,54,2016,,Toma 2016 The Delphi technique: Methodological considerations and the need for reporting guidelines in medical journals Int. J. Public Heal. Res.,ref54
+IEEE-178,55,,10.1080/13645570701334084,,ref55
+IEEE-178,56,,10.1016/j.jpsychires.2018.05.012,,ref56
+IEEE-178,57,,10.1287/mnsc.9.3.458,,ref57
+IEEE-178,58,,10.34190/jbrm.17.2.04,,ref58
+IEEE-178,59,,10.12821/ijispm100103,,ref59
+IEEE-178,60,,,Kopper Business-managed IT: A conceptual framework and empirical illustration Proc. ECIS,ref60
+IEEE-178,61,,,Wulf Preparing for a digital future: Cloud strategy at continental AG Proc. ICIS,ref61
+IEEE-178,62,,10.17705/1cais.03102,,ref62
+IEEE-178,63,,10.1016/j.compind.2003.10.001,,ref63
+IEEE-178,64,,10.1017/s1049096520000840,,ref64
+IEEE-178,65,,10.1016/j.infoandorg.2020.100314,,ref65
+IEEE-178,66,,10.25300/misq/2020/13879,,ref66
+IEEE-183,1,2022,,Shiwei 2022 Research on low-code application platform of evolutionary multi-objective optimization algorithm [D] Xidian University,ref1
+IEEE-183,2,2022,,"Shijie 2022 The difference and connection between low code, pure code and no code [J] Network Security and Informatization",ref2
+IEEE-183,3,2022,,Tianyuan 2022 Development of contract management system based on low-code platform [J] Computer Knowledge and Technology,ref3
+IEEE-183,4,2022,,Zhe 2022 Research on the application of low-code development platform in the digital transformation of enterprises [J] Internet Weekly,ref4
+IEEE-186,1,,10.1007/s10270-021-00970-2,,ref13
+IEEE-186,2,,10.1109/models-c53483.2021.00018,,ref12
+IEEE-186,3,2022,,2022 Node-RED: Low-code development platform,ref15
+IEEE-186,4,,10.1145/3417990.3420210,,ref14
+IEEE-186,5,,10.1007/s10270-020-00855-w,,ref52
+IEEE-186,6,,10.1145/3417990.3420208,,ref11
+IEEE-186,7,2011,,"2011 ISO/IEC 25010:2011, Systems and software engineering - Systems and Software Quality Requirements and Evaluation (SQuaRE) - System and software quality models ISO",ref10
+IEEE-186,8,2002,,kan 2002 Metrics and Models in Software Quality Engineering,ref17
+IEEE-186,9,2022,,2022 Fast time to first data,ref16
+IEEE-186,10,,10.1007/978-3-319-07013-1_21,,ref19
+IEEE-186,11,2003,10.1023/a:1025166710988,ortega 2003 Construction of a systemic quality model for evaluating a software product Softw Qual J,ref18
+IEEE-186,12,0,,gonzález 0 Swet-qum: A quality in use extension model for semantic web exploration tools,ref51
+IEEE-186,13,,10.1109/etcm.2017.8247486,,ref50
+IEEE-186,14,2018,,valsamakis 2018 Personal Applications in the Internet of Things Through Visual End-User Programming,ref46
+IEEE-186,15,,10.1145/3341105.3373873,,ref45
+IEEE-186,16,,10.1109/wicsa.2011.20,,ref48
+IEEE-186,17,,10.1109/iwmn.2015.7322984,,ref47
+IEEE-186,18,,10.1016/j.jnca.2014.02.013,,ref42
+IEEE-186,19,2014,10.1016/j.comnet.2014.02.010,garcía 2014 Midgar: Generation of heterogeneous objects interconnecting applications. a domain specific language proposal for internet of things scenarios Comput Netw,ref41
+IEEE-186,20,,10.1007/978-3-319-48829-5_7,,ref44
+IEEE-186,21,,10.1109/dasa51403.2020.9317159,,ref43
+IEEE-186,22,,10.1016/j.infsof.2019.01.006,,ref49
+IEEE-186,23,0,,moreira 0 Evaluating the usability in domain-specific languages,ref8
+IEEE-186,24,,10.1007/s10270-013-0387-8,,ref7
+IEEE-186,25,,10.1007/978-3-319-97925-0_42,,ref9
+IEEE-186,26,,10.1109/seaa51224.2020.00036,,ref4
+IEEE-186,27,2012,,di ruscio 2012 Model Transformation,ref3
+IEEE-186,28,,10.1145/3417990.3420204,,ref6
+IEEE-186,29,0,,tisi 0 Lowcomote: Training the Next Generation of Experts in Scalable Low-Code Engineering Platforms,ref5
+IEEE-186,30,,10.1016/j.jss.2021.111087,,ref40
+IEEE-186,31,,10.1109/uic-atc-scalcom.2014.95,,ref35
+IEEE-186,32,,10.1016/j.compind.2016.05.010,,ref34
+IEEE-186,33,2020,,soukaras 2020 IoTSuite: A toolsuite for prototyping internet of things applications The 4th Workshop on on Computing and Networking for Internet of Things (ComNet-IoT 2015),ref37
+IEEE-186,34,2016,,harrand 2016 Thingml A language and code generation framework for heterogeneous targets,ref36
+IEEE-186,35,2022,,ihirwe 2022 Software product quality evaluation questionnaire for IoT LCDP&MDE,ref31
+IEEE-186,36,,10.1016/j.procir.2017.01.058,,ref30
+IEEE-186,37,,10.1109/dasc-picom-datacom-cyberscitec.2016.81,,ref33
+IEEE-186,38,,10.1109/cccs.2019.8888136,,ref32
+IEEE-186,39,2021,,ihirwe 2021 Towards a modeling and analysis environment for industrial iot systems STAF Workshops,ref2
+IEEE-186,40,,10.1109/ms.2017.1,,ref1
+IEEE-186,41,,10.1109/access.2021.3092528,,ref39
+IEEE-186,42,,10.1109/jiot.2020.2971013,,ref38
+IEEE-186,43,,10.1109/eit48999.2020.9208288,,ref24
+IEEE-186,44,,10.1109/icodse.2016.7936138,,ref23
+IEEE-186,45,2020,10.1049/iet-sen.2020.0037,luana 2020 IET Software,ref26
+IEEE-186,46,,10.1007/978-3-030-58793-2_2,,ref25
+IEEE-186,47,2007,10.1007/s11219-007-9029-0,côté 2007 In search for a widely applicable and accepted software quality model for software quality engineering Software Quality Journal,ref20
+IEEE-186,48,,10.1002/nem.2115,,ref22
+IEEE-186,49,,10.11113/jt.v77.6107,,ref21
+IEEE-186,50,,10.2196/14266,,ref28
+IEEE-186,51,0,,boarim 0 CRM systems quality evaluation,ref27
+IEEE-186,52,,10.1007/s11219-016-9324-8,,ref29
+IEEE-193,1,,10.1016/j.ifacol.2019.10.060,,ref73
+IEEE-193,2,,10.1109/edocw.2018.00013,,ref72
+IEEE-193,3,,10.1145/3486949.3486964,,ref71
+IEEE-193,4,,10.1080/17517575.2018.1462403,,ref70
+IEEE-193,5,,10.1109/models-c53483.2021.00025,,ref76
+IEEE-193,6,0,,ullrich 0 Celonis Studio: A Low-Code Development Platform for Citizen Developers Proc CEUR Workshop,ref77
+IEEE-193,7,,10.1007/978-3-030-89159-6_3,,ref74
+IEEE-193,8,0,,iho 0 Supporting Knowledge Integration with Low-Code Development Platforms Proc ECIS 2021,ref39
+IEEE-193,9,,10.1109/models-c53483.2021.00016,,ref75
+IEEE-193,10,0,,boell 0 IT Artifact Supporting Exploratory Literature Searches for Information Systems Research Proc ACIS 2019,ref38
+IEEE-193,11,,10.1109/wf-iot.2019.8767313,,ref78
+IEEE-193,12,,10.1145/3453932,,ref79
+IEEE-193,13,,10.4324/9780203710753-35,,ref33
+IEEE-193,14,,10.1007/978-3-030-89159-6_14,,ref32
+IEEE-193,15,2021,,2021 Garnter 2021 Magic Quadrant for Enterprise Low-Code Application Patforms Gartner,ref31
+IEEE-193,16,,10.1145/3417990.3420197,,ref30
+IEEE-193,17,2002,,webster 2002 Analyzing the Past to Prepare for the Future: Writing a Literature Review MIS Q Manag Inf Syst,ref37
+IEEE-193,18,,10.1007/bf01938871,,ref36
+IEEE-193,19,,10.17705/lcais.03709,,ref35
+IEEE-193,20,,10.3389/fpsyg.2021.630145,,ref34
+IEEE-193,21,,10.1145/3417990.3420196,,ref60
+IEEE-193,22,,10.21125/inted.2020.2341,,ref62
+IEEE-193,23,,10.7236/ijasc.2017.6.4.7,,ref61
+IEEE-193,24,,10.1109/i4tech48345.2020.9102703,,ref63
+IEEE-193,25,,10.1109/models-c53483.2021.00017,,ref28
+IEEE-193,26,,10.1109/icstcee49637.2020.9277404,,ref64
+IEEE-193,27,,10.1145/3475716.3475782,,ref27
+IEEE-193,28,,10.1109/iciea52957.2021.9436754,,ref65
+IEEE-193,29,,10.1145/3417990.3420199,,ref66
+IEEE-193,30,,10.1145/3417990.3420206,,ref29
+IEEE-193,31,,10.1145/3417990.3420198,,ref67
+IEEE-193,32,2021,,wang 2021 Teaching Tip A Teaching Module of No-Code Business App Development J Inform Syst Educ,ref68
+IEEE-193,33,,10.1007/s12599-021-00726-8,,ref69
+IEEE-193,34,,10.1063/5.0042213,,ref2
+IEEE-193,35,2014,,richardson 2014 New Development Platforms Emerge For Customer-Facing Applications,ref1
+IEEE-193,36,,10.1145/3417990.3420210,,ref20
+IEEE-193,37,2017,,rymer 2017 The Forrester Wave Low-Code Development Platforms For AD&D Pros,ref22
+IEEE-193,38,,10.48009/2_iis_2018132?139,,ref21
+IEEE-193,39,,10.1145/3417990.3420204,,ref24
+IEEE-193,40,2021,,2021 The Low-Code Development Guide Outsystems,ref23
+IEEE-193,41,,10.1007/978-3-030-79186-5_25,,ref26
+IEEE-193,42,,10.1145/3417990.3420207,,ref25
+IEEE-193,43,,10.1007/978-3-030-85874-2_36,,ref50
+IEEE-193,44,,10.33436/v31i3y202110,,ref51
+IEEE-193,45,,10.1007/978-3-030-86797-3_32,,ref59
+IEEE-193,46,,10.1109/models-c53483.2021.00022,,ref58
+IEEE-193,47,,10.1145/3417990.3420203,,ref57
+IEEE-193,48,,10.1109/africon51333.2021.9570936,,ref56
+IEEE-193,49,,10.1007/978-3-030-51369-6_7,,ref55
+IEEE-193,50,,10.1145/3417990.3420208,,ref54
+IEEE-193,51,,10.1109/models-c53483.2021.00120,,ref53
+IEEE-193,52,,10.3390/fi13100249,,ref52
+IEEE-193,53,,10.1145/3417990.3420195,,ref10
+IEEE-193,54,,10.1108/jstpm-06-2021-0084,,ref11
+IEEE-193,55,,10.1007/978-3-030-85874-2_35,,ref40
+IEEE-193,56,,10.3390/fi13100249,,ref12
+IEEE-193,57,2020,,wulf 2020 Platform-As-A-Service Post-Adoption by Large-Scale Organizations A Research Model Design,ref13
+IEEE-193,58,0,,asatiani 0 Why Cloud?: A Review of Cloud Adoption Determinants in Orgnanizations Proc ECIS 2015,ref14
+IEEE-193,59,,10.1057/palgrave.ejis.3000716,,ref15
+IEEE-193,60,0,,kopper 0 Towards a Taxonomy for Shadow IT Proc AMCIS 2016,ref82
+IEEE-193,61,,10.24251/hicss.2021.215,,ref16
+IEEE-193,62,,10.4018/ijitbag.2018070104,,ref81
+IEEE-193,63,,10.3390/app10010012,,ref17
+IEEE-193,64,2022,,vailshery 2022 Low-code and No-Code Platforms Statistics & Facts,ref84
+IEEE-193,65,0,,krejci 0 Innovating with Employees: an Exploratory Study of Idea Development on Low-Code Development Platforms Proc ECIS 2021,ref18
+IEEE-193,66,2021,,goasduff 2021 Gartner says cloud will be the centerpiece of new digital experiences,ref83
+IEEE-193,67,,10.1145/3417990.3420202,,ref19
+IEEE-193,68,,10.1145/3239372.3239387,,ref80
+IEEE-193,69,0,,"fuerstenau 0 Growth, Complexity, and Generativity of Digital Platforms: The Case of Otto. de Proc ICIS 2019",ref89
+IEEE-193,70,,10.1109/models50736.2021.00030,,ref4
+IEEE-193,71,,10.24251/hicss.2022.575,,ref3
+IEEE-193,72,,10.1109/msr52588.2021.00018,,ref6
+IEEE-193,73,,10.1145/3486609.3487196,,ref5
+IEEE-193,74,2022,,2022 Integration Overview Mendix,ref85
+IEEE-193,75,2021,,costello 2021 Gartner Forecasts Worldwide Low-Code Development Technologies Market to Grow 23% in 2021,ref8
+IEEE-193,76,2022,,2022 Quickly Integrate Everything and Connect to Anything Outsystems,ref86
+IEEE-193,77,2019,,hyun 2019 Design and Implementation of a Low-Code / No-Code System Journal of Advanced Smart Convergence(JASC),ref7
+IEEE-193,78,0,,beranic 0 Adoption and Usability of Low-Code / No-Code Development Tools Proc of the Central European Conf on Information and Intelligent Systems,ref49
+IEEE-193,79,,10.17705/1jais.00367,,ref87
+IEEE-193,80,,10.12821/ijispm100103,,ref88
+IEEE-193,81,0,,prinz 0 Low-Code Development Platforms: A Literature Review AMCIS 2021 Proc,ref9
+IEEE-193,82,,10.1109/access.2020.2966919,,ref46
+IEEE-193,83,,10.1177/0018720820920429,,ref45
+IEEE-193,84,,10.1109/models-c53483.2021.00015,,ref48
+IEEE-193,85,,10.1145/3417990.3420209,,ref47
+IEEE-193,86,0,,tisi 0 Lowcomote: Training the Next Generation of Experts in Scalable Low-Code Engineering Platforms Proc CEUR Work 2019,ref42
+IEEE-193,87,,10.1109/seaa51224.2020.00036,,ref41
+IEEE-193,88,,10.1109/models-c53483.2021.00020,,ref44
+IEEE-193,89,,10.37622/ijaer/16.5.2021.346?351,,ref43
+IEEE-194,1,,10.1007/s40815-022-01292-1,,ref8
+IEEE-194,2,,10.1007/s10489-021-02379-2,,ref7
+IEEE-194,3,,10.1177/10943420221085000,,ref9
+IEEE-194,4,,10.1109/jsac.2022.3142295,,ref4
+IEEE-194,5,,10.1049/cmu2.12456,,ref3
+IEEE-194,6,,10.1007/s00453-022-01025-8,,ref6
+IEEE-194,7,,10.1007/s10270-021-00964-0,,ref5
+IEEE-194,8,,10.1108/itp-01-2021-0048,,ref10
+IEEE-194,9,,10.1109/lcomm.2022.3154799,,ref2
+IEEE-194,10,,10.1007/s10623-021-00963-8,,ref1
+RSL2025,1,,10.1016/j.eng.2020.07.007,,ref1
+RSL2025,2,2023,,"2023 Low-code Development Platform Market Size, Share & Trends Analysis Report By Application Type (Web-based, Mobile-based), By Deployment Type (Cloud, On-premise), By Organization Size, By End-use, By Region, And Segment Forecasts, 2023 - 2030 Grand View Research, Inc",ref2
+RSL2025,3,,10.1007/s10664-022-10244-0,,ref3
+RSL2025,4,,10.1007/978-981-99-3311-2_9,,ref4
+RSL2025,5,2023,,Gómez 2023 Advanced Security Capabilities in Oracle’s Low-Code Development Platforms Journal of Cloud Computing and Security,ref5
+RSL2025,6,2023,,Lee 2023 Innovative Use of Case Management and Decisioning in Pegasystems International Journal of Business Process Management,ref6
+RSL2025,7,,10.1088/1742-6596/1964/4/042061,,ref7
+RSL2025,8,2023,,"Paavo 2023 Emerging low-code/no-code paradigm: Evaluating adoption, opportunities, and cyber security challenges in the information technology sector",ref8
+RSL2025,9,2023,,Miguel 2023 You Are Doing it Wrong - On Vulnerabilities in Low Code Development Platforms,ref9
+RSL2025,10,2022,,Laura 2022 Implementing a Mendix low-code application using best practices,ref10
+RSL2025,11,2022,,Alkisti 2022 Safety Risks and Security Threats in Low-code Software Development,ref11
+RSL2025,12,2022,,Niels van der 2022 Exploring Change Impact Analysis in Low-Code Development Platforms,ref12
+RSL2025,13,2019,,Pulido 2019 Applying Behavior Driven Development Practices,ref13
+RSL2025,14,2015,,Nechyporenko 2015 ServiceNow as a platform - practical research,ref14
+RSL2025,15,,10.31410/itema.s.p.2019.91,,ref15
+RSL2025,16,2022,,Spets 2022 Application Security Verification Standard Compliance Analysis of a Low Code Development Platform,ref16
+RSL2025,17,2023,,Sharanya 2023 HANDLING WORK FROM HOME SECURITY ISSUES IN HANDLING WORK FROM HOME SECURITY ISSUES IN SALESFORCE SALESFORCE,ref17
+RSL2025,18,2023,,Sadaf 2023 Ensuring Data Security on Salesforce: A Comprehensive Review of Security Measures and Best Practices,ref18
+RSL2025,19,,10.2139/ssrn.4508548,,ref19
+RSL2025,20,2018,,Mike 2018 Overcoming the risks of privileged user abuse in Salesforce,ref20
+RSL2025,21,2018,,Terrence 2018 Cloud Implications on Software Network Structure and Security Risks,ref21
+RSL2025,22,2024,,Jens 2024 Best Practices for Microsoft Power Apps Implementation,ref22
+RSL2025,23,2021,,"Ulrich 2021 Low code platforms: Promises, concepts and prospects. A comparative study of ten systems Universität Duisburg-Essen, Institut für Informatik und Wirtschaftsinformatik (ICB), Essen",ref23
+RSL2025,24,2022,,2022 Driving citizen development through the enterprise-wide deployment of low-code development platforms,ref24
+RSL2025,25,2024,,Rao 2024 Enhancing Cloud Security with Oracle Cloud Security Applications,ref25
+RSL2025,26,2024,,Low/No Code Development in 2024: How It Works & Use Cases,ref26
+RSL2025,27,,10.1145/3475716.3475782,,ref27

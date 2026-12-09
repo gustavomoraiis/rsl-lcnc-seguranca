@@ -1,0 +1,225 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazilian]{babel}
+\usepackage{lmodern,microtype}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{booktabs,array,tabularx,multirow}
+\usepackage{graphicx,tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{0pt}
+\captionsetup{font=small,labelfont=bf}
+
+% === ATUALIZAR AQUI: URL do repositório de replicação (GitHub/Zenodo) ===
+\newcommand{\repourl}{https://github.com/gustavomoraiis/rsl-lcnc-seguranca}
+
+\title{Riscos de segurança em plataformas Low-Code/No-Code usadas por \textit{citizen developers}: uma revisão sistemática da literatura (2022--2026)}
+\author{%
+  Gabriel Pereira do Carmo\thanks{\texttt{gabrielcarmobr19@gmail.com}} \and
+  Gustavo Henrique Morais da Silva\thanks{\texttt{gsilva.2026@alunos.utfpr.edu.br}} \and
+  Lucas Beluomini\thanks{\texttt{lucasbeluomini@alunos.utfpr.edu.br}} \and
+  Samuel Costa Ney\thanks{\texttt{samuelcney2@gmail.com}}\\[0.4em]
+  \small Universidade Tecnológica Federal do Paraná (UTFPR)\\
+  \small Disciplina de Engenharia de Software Empírica
+  % TODO: confirmar campus/programa
+}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent\textbf{Contexto.} Plataformas Low-Code/No-Code (LCNC) permitem que profissionais de negócio, os \textit{citizen developers}, construam sistemas ligados a dados corporativos, muitas vezes fora da supervisão da TI. \textbf{Objetivo.} Mapear o que a literatura de 2022 a 2026 reporta sobre vulnerabilidades, fatores causais e estratégias de mitigação de segurança nesse cenário, e com que nível de evidência. \textbf{Método.} Revisão sistemática com protocolo baseado em Kitchenham, busca na IEEE Xplore (204 registros), triagem em dois estágios, \textit{backward snowballing} e avaliação de qualidade. \textbf{Resultados.} Dez estudos foram incluídos. Exposição e vazamento de dados foi o risco mais citado (7 de 10 estudos), seguido de conformidade, governança e \textit{shadow IT} (5) e de controle de acesso (4). Só 4 estudos apresentam dados próprios sobre segurança, apenas 2 tratam o \textit{citizen developer} como foco central e nenhum compara vulnerabilidades entre \textit{citizen developers} e desenvolvedores profissionais. Só um estudo mede a eficácia de uma mitigação contra ataques (bloqueio de 95,7\% de 140 prompts adversariais). \textbf{Conclusão.} A associação entre \textit{citizen development} e vulnerabilidades é mais afirmada do que testada. O pacote de replicação traz dados, planilhas e \textit{scripts}. As limitações incluem base única, pré-triagem assistida por IA sem conferência humana e \textit{snowballing} incompleto.
+\end{abstract}
+
+\noindent\textbf{Palavras-chave:} low-code, no-code, \textit{citizen development}, segurança de software, revisão sistemática, \textit{shadow IT}.
+
+\begin{center}\rule{0.5\linewidth}{0.4pt}\end{center}
+\begin{otherlanguage}{english}
+\begin{abstract}
+\noindent\textbf{Background.} Low-Code/No-Code (LCNC) platforms let business professionals, the citizen developers, build systems connected to corporate data, often outside IT oversight. \textbf{Aim.} To map what the 2022--2026 literature reports on security vulnerabilities, causal factors and mitigation strategies in this setting, and how strong the evidence is. \textbf{Method.} Systematic review following a protocol based on Kitchenham, searching IEEE Xplore (204 records), two-stage screening, backward snowballing and quality assessment. \textbf{Results.} Ten studies were included. Data exposure and leakage was the most frequently reported risk (7 of 10 studies), followed by compliance, governance and shadow IT (5) and access control (4). Only 4 studies present their own security data, only 2 focus on the citizen developer, and none compares vulnerabilities between citizen and professional developers. Only one study measures a mitigation against attacks (95.7\% of 140 adversarial prompts blocked). \textbf{Conclusion.} The link between citizen development and vulnerabilities is asserted more than tested. A replication package provides data, spreadsheets and scripts. Limitations include a single database, AI-assisted screening without human verification, and incomplete snowballing.
+\end{abstract}
+\noindent\textbf{Keywords:} low-code, no-code, citizen development, software security, systematic review, shadow IT.
+\end{otherlanguage}
+
+\section{Introdução}
+Plataformas Low-Code/No-Code (LCNC) reduziram a barreira técnica do desenvolvimento e deram a profissionais de áreas de negócio, os \textit{citizen developers}, autonomia para construir e integrar sistemas a bancos de dados corporativos. Isso acontece com frequência à margem da TI, o que alimenta o fenômeno do \textit{shadow IT}. Esses desenvolvedores costumam ter pouca formação em arquitetura, testes e práticas de código seguro, como as publicadas pela OWASP~\cite{owasp2021}.
+
+O grupo parte de uma hipótese de trabalho: o uso de ferramentas LCNC por não especialistas negligencia pilares como controle de acesso, sanitização de dados e criptografia, e introduz vulnerabilidades silenciosas que ampliam a superfície de ataque e os riscos de conformidade e vazamento de dados. A hipótese orienta o interesse da revisão, mas não a seleção dos estudos: pela regra do protocolo, nenhum artigo é excluído por contrariá-la.
+
+Este artigo relata a fase 1 de um projeto de duas fases, uma revisão sistemática da literatura (RSL). A fase 2, um estudo de caso em empresas e um guia de desenvolvimento seguro, está fora do escopo deste texto. As contribuições são:
+\begin{itemize}[nosep]
+  \item uma síntese de 10 estudos de 2022 a 2026, organizada por tipo de risco, fator causal e estratégia de mitigação, com a contagem de estudos por categoria e a separação entre o que foi medido, percebido por especialistas ou apenas afirmado;
+  \item uma avaliação da qualidade e do nível de evidência desses estudos, com análise de sensibilidade;
+  \item um pacote de replicação com string de busca, registros exportados, decisões de triagem, planilha de \textit{snowballing}, formulários de qualidade e extração e \textit{scripts}, disponível em \url{\repourl}.
+\end{itemize}
+
+\section{Trabalhos relacionados}
+Hathnagoda e Wickramarachchi~\cite{hathnagoda2024} classificam riscos de segurança em sete plataformas (Mendix, OutSystems, Power Apps, ServiceNow, Salesforce, Oracle e Pegasystems) em uma revisão com 27 estudos. O texto é curto, não informa a janela temporal nem avalia a qualidade dos estudos, e suas referências incluem dissertações, documentos de fornecedores e itens que não conseguimos verificar. Neste trabalho ele serve como controle da string de busca e como fonte de \textit{snowballing}, e fica fora da síntese. Rokis e Kirikova~\cite{rokis2022} revisam desafios gerais do LCNC e tratam segurança como um entre vários temas. Lourenço et al.~\cite{lourenco2023} fazem uma revisão leve e entrevistam seis especialistas para listar vulnerabilidades por perspectiva (plataforma, desenvolvedor e \textit{plugins}); esse estudo foi encontrado por \textit{snowballing} e entra na síntese.
+
+Em relação a esses trabalhos, esta RSL declara a janela (2022 a 2026), registra a string e as decisões de cada etapa, separa dado medido de dado afirmado, e trata o \textit{citizen developer} e o uso de IA no desenvolvimento como eixos de análise.
+
+\section{Método}
+O protocolo segue Kitchenham e Charters~\cite{kitchenham2007} e o \textit{snowballing} segue Wohlin~\cite{wohlin2014}. A versão completa do protocolo está no pacote de replicação.
+
+\subsection{Questões de pesquisa}
+\begin{description}[nosep,leftmargin=2.2em,style=sameline]
+  \item[RQ1] Que tipos de vulnerabilidades e riscos de segurança são reportados em aplicações desenvolvidas em plataformas LCNC?
+  \item[RQ2] Que fatores de plataforma, de perfil do desenvolvedor e organizacionais (como \textit{shadow IT}) são associados à introdução dessas vulnerabilidades?
+  \item[RQ3] Que estratégias de mitigação, ferramentas de auditoria automatizada e arcabouços de governança são propostos, e que evidência sustenta sua eficácia?
+  \item[RQ4] Que métodos de pesquisa e níveis de evidência sustentam os achados da área, e que lacunas permanecem?
+  \item[RQ5] Que riscos de segurança adicionais o uso de IA no desenvolvimento introduz em aplicações LCNC, e como a literatura propõe tratá-los?
+\end{description}
+
+\subsection{Busca}
+A busca usou uma única base, a IEEE Xplore (Command Search, campo \textit{All Metadata}, anos 2022 a 2026). A string combina duas facetas: plataforma (``low-code'', ``low code'', ``no-code'', ``no code'', LCNC, LCDP) e segurança (\textit{secur*, vulnerab*, threat*, risk*, privacy, ``data leak'', ``data leakage'', ``data breach'', ``access control'', compliance, governance, audit*}). Optamos por não tornar obrigatória a faceta de perfil (\textit{citizen developer}, \textit{shadow IT}), porque muita literatura de segurança em LCNC não usa esses termos no título ou no resumo. O piloto de 4 de novembro de 2026 exibiu 217 resultados na página, e a exportação de 5 de novembro gerou 204 registros, que são a base da triagem; não investigamos a diferença, e ela é uma limitação (Seção~\ref{sec:ameacas}). A string exata, a data e os arquivos exportados estão no pacote.
+
+Antes da triagem, a string foi calibrada com um conjunto de controle de dez estudos: a RSL de Hathnagoda e Wickramarachchi~\cite{hathnagoda2024} e os nove estudos incluídos na triagem 2. A busca recuperou os dez. O resultado é em parte circular, porque nove dos dez estudos vieram da própria busca; a sensibilidade independente é medida depois do \textit{snowballing}.
+
+\subsection{Critérios de seleção e triagens}
+Os critérios derivam do PICOC. Para inclusão, o estudo precisa (CI1) abordar segurança em aplicações ou plataformas LCNC, (CI2) tratar de desenvolvimento em plataformas LCNC, (CI3) ter sido publicado de 2022 em diante, (CI4) trazer evidência (estudo empírico, proposta com avaliação ou relato de experiência estruturado) e (CI5) estar em inglês ou português. São excluídos duplicatas (CE1), estudos secundários (CE2, que alimentam o \textit{snowballing}, mas não a síntese), textos curtos, tutoriais e apresentações sem dados (CE3), estudos que citam LCNC ou segurança só de passagem (CE4), textos inacessíveis (CE5) e trabalhos não revisados por pares (CE6).
+
+A triagem seguiu o princípio liberal (na dúvida, o estudo avança). A \textbf{triagem 1}, de título, resumo e palavras-chave, foi feita por pré-triagem assistida por um modelo de linguagem, e sua proposta foi adotada como decisão. Não calculamos a concordância entre revisores humanos (Kappa de Cohen~\cite{cohen1960}) nessa etapa; a dupla triagem humana cega de uma amostra, com Kappa mínimo de 0,61, é etapa futura. Na \textbf{triagem 2}, o texto integral dos 27 registros que avançaram foi lido, com critério e justificativa registrados para cada exclusão.
+
+\subsection{\textit{Snowballing}}
+Os estudos incluídos e os dois secundários da triagem (CE2), mais a RSL de 2025, formaram o conjunto inicial de 12 documentos. No \textit{backward snowballing} extraímos as listas de referências do Crossref, conferidas contra os PDFs, mantivemos a janela de 2022 a 2026 e classificamos cada candidato por título e metadados. Os selecionados foram lidos (texto integral ou resumo, conforme o acesso). A regra de parada do protocolo é que o processo termina quando uma iteração inteira não inclui estudo novo~\cite{wohlin2014}. O \textit{forward snowballing} (Google Scholar, ``Citado por'') não foi executado; estudos muito recentes também ficam invisíveis a ele~\cite{badampudi2015}.
+
+\subsection{Avaliação de qualidade e extração}
+Cada estudo recebeu sete questões de qualidade (QA1 a QA7: objetivos, contexto, método, evidência dos riscos, resultados sustentados, limitações e avaliação da solução proposta), com Sim = 1, Parcial = 0,5 e Não = 0. A nota é a soma dividida pelas questões aplicáveis (a QA7 só se aplica a propostas). Nenhum estudo foi excluído por nota: ela pesa na síntese (alto $\geq$ 0,75; médio de 0,50 a 0,74; baixo $<$ 0,50) e fundamenta uma análise de sensibilidade que repete as contagens sem os estudos de menor nota. Cada estudo também recebeu um nível de evidência de 1 a 4 (1: ensaio randomizado em ambiente real; 2: estudo comparativo concorrente; 3: experimento em ambiente artificial; 4: opinião de especialistas com consenso sem validação formal).
+
+O formulário de extração separa o que o autor reporta do que o revisor infere. Os riscos foram enquadrados no MITRE CWE~\cite{cwe} e no OWASP Top 10~\cite{owasp2021} quando havia correspondência. Em cada categoria de risco ou fator, um código registra a natureza do dado: \textbf{M}, medido ou observado nos dados do próprio estudo; \textbf{P}, percepção de especialistas coletada pelo estudo; \textbf{A}, afirmado ou citado, sem dados próprios. Para mitigações, \textbf{E} indica avaliação empírica no estudo (de adoção ou desempenho, não necessariamente de eficácia contra vulnerabilidades), \textbf{P} proposta sem avaliação e \textbf{C} recomendação baseada em literatura ou opinião. A síntese é descritiva e temática, sem meta-análise, porque os desenhos e as métricas são heterogêneos.
+
+\subsection{Uso de IA no processo}
+Um modelo de linguagem fez a pré-triagem da triagem 1 e pré-preencheu a avaliação de qualidade e a extração. Esses preenchimentos são propostas: a conferência de cada linha por um segundo revisor humano é etapa futura. O modelo, a versão e as instruções devem constar no pacote de replicação.
+
+\section{Resultados}
+\subsection{Seleção dos estudos}
+A Figura~\ref{fig:fluxo} resume o fluxo. A busca exportou 204 registros. A pré-triagem do título e do resumo deixou 27 para leitura integral (4 ``Incluir'' e 23 ``Talvez'') e excluiu 177, principalmente por CI1 (78 registros, segurança fora do foco), CI2 (36), CE4 (30) e CE3 (25). Muitas exclusões por CI2 vêm de termos como \textit{low code rate} e \textit{low code coverage}, que a string captura fora de LCNC. Na triagem 2, nove estudos foram incluídos e 18 excluídos (6 por CI1, 6 por CE4, 3 por CI4, 2 por CE2 e 1 por CI2).
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[node distance=7mm, box/.style={draw,rounded corners=2pt,align=center,font=\small,text width=6.2cm,inner sep=4pt}, side/.style={draw,rounded corners=2pt,align=left,font=\footnotesize,text width=5.6cm,inner sep=4pt}, >=Stealth]
+  \node[box] (a) {IEEE Xplore, busca A (2022--2026)\\ 217 exibidos; \textbf{204} exportados};
+  \node[box,below=of a] (b) {Triagem 1 (título e resumo)\\ pré-triagem assistida por IA};
+  \node[box,below=of b] (c) {Triagem 2 (texto integral)\\ \textbf{27} estudos lidos};
+  \node[box,below=of c] (d) {\textit{Backward snowballing}, iteração 1\\ 12 sementes, 394 referências, 140 em 2022--2026\\ 126 candidatos fora dos 204};
+  \node[box,below=of d] (e) {\textbf{10} estudos na síntese\\ (9 da busca A + 1 do \textit{snowballing})};
+  \node[side,right=10mm of b,yshift=-3mm] (sb) {177 excluídos: CI1 78, CI2 36, CE4 30, CE3 25, CE2 5, CI4 3};
+  \node[side,right=10mm of c,yshift=-3mm] (sc) {18 excluídos: CI1 6, CE4 6, CI4 3, CE2 2, CI2 1};
+  \node[side,right=10mm of d,yshift=-3mm] (sd) {100 excluídos por título; 4 fontes secundárias; 16 sem resumo verificado; 6 lidos (1 incluído, 4 excluídos, 1 inacessível)};
+  \draw[->] (a)--(b); \draw[->] (b)--(c); \draw[->] (c)--(d); \draw[->] (d)--(e);
+  \draw[->] (b.east)--(sb.west); \draw[->] (c.east)--(sc.west); \draw[->] (d.east)--(sd.west);
+\end{tikzpicture}
+\caption{Fluxo de seleção. Os 394 documentos do \textit{snowballing} são referências das 12 sementes; contagens da iteração 1 (\textit{backward}).}
+\label{fig:fluxo}
+\end{figure}
+
+No \textit{backward snowballing} (iteração 1), as 12 sementes somaram 394 referências, das quais 140 estão na janela de 2022 a 2026 e 4 já constavam nos 204. Dos 126 candidatos distintos, 100 foram excluídos por título e metadados (56 por CE6, 36 por CI2, 7 por CI1 e 5 por CE2), 4 são fontes secundárias, 16 ficaram marcados para verificação de resumo e 6 foram lidos. Desses seis, um foi incluído (Lourenço et al.~\cite{lourenco2023}). Os demais foram excluídos: o arcabouço LowDevSecOps de Sedrakyan et al., por CI4 (conceitual, com um caso hipotético e sem avaliação); o estudo de Viljoen et al., por CE4 (segurança só de passagem); o de Heuer et al. sobre governança de plataformas, por CI1 (decisão pelo resumo e pela introdução); e o de Haag e Eckhardt, por CI2 (\textit{shadow IT} em geral, sem LCNC, decisão pelo resumo). O sexto, um capítulo de livro sobre gestão estratégica de riscos com arquitetura corporativa, não pôde ser lido e permanece sem decisão.
+
+Como o \textit{snowballing} incluiu um estudo novo, o protocolo exige uma segunda iteração, que não foi concluída (Seção~\ref{sec:ameacas}). O estudo incluído não está na IEEE Xplore (foi publicado pela IARIA), o que reflete o limite da base única e não uma falha da string. Entre os candidatos com DOI da IEEE fora dos 204, oito eram inelegíveis e um segue sem decisão.
+
+\subsection{Características dos estudos}
+A Tabela~\ref{tab:estudos} caracteriza os dez estudos. Há um experimento, dois estudos de caso, um \textit{survey} (entrevistas e Delphi), duas análises de aplicações e plataformas, três propostas com avaliação e um texto que se apresenta como revisão sem método descrito. Oito estão no nível de evidência 3 e dois no nível 4; nenhum chega aos níveis 1 ou 2. A distribuição por ano é 2022 (2), 2023 (3), 2024 (0), 2025 (3) e 2026 (2); a ausência de estudos de 2024 pode vir da base única. O \textit{citizen developer} é foco central em 2 estudos~\cite{wepper2025,piridi2025}, aparece de forma parcial em 3 e não é o foco nos outros 5. A hierarquia de evidência do protocolo não prevê estudo de caso sem grupo de comparação nem análise de CVEs; esses casos foram colocados no nível 3, e a lacuna deve ser corrigida na revisão do protocolo.
+
+\begin{table}[t]
+\centering\small
+\caption{Estudos incluídos. QA: nota normalizada e, entre parênteses, o peso na síntese.}
+\label{tab:estudos}
+\input{tabelas/estudos}
+\end{table}
+
+A nota de QA tem média de 0,64 e mediana de 0,67 (Tabela~\ref{tab:qa}). Cinco estudos têm peso alto, três médio e dois baixo. Os dois de peso baixo são o texto sobre Power Platform e IA responsável~\cite{piridi2025}, que não descreve método e cita ``mais de 20 estudos de caso'' e percentuais sem fonte, e o de mineração de dados em redes elétricas~\cite{cui2023}, de quatro páginas, com ganhos percentuais sem descrição de dados ou \textit{baselines}. O primeiro tem CI4 duvidoso e deve ser rediscutido na conferência humana.
+
+\begin{table}[t]
+\centering\small
+\caption{Avaliação de qualidade (Sim = 1, Parcial = 0,5, Não = 0, NA = não se aplica). Pré-preenchida com apoio de IA; conferência humana pendente.}
+\label{tab:qa}
+\input{tabelas/qa}
+\end{table}
+
+\subsection{RQ1: riscos e vulnerabilidades reportados}
+A Tabela~\ref{tab:riscos} agrega os estudos por categoria de risco. A categoria mais frequente é exposição e vazamento de dados (7 de 10), seguida de conformidade, governança e \textit{shadow IT} (5) e de controle de acesso e autenticação (4). Injeção, XSS e CSRF, criptografia e proteção de dados, configuração insegura, integrações e componentes de terceiros e riscos de IA aparecem em 3 estudos cada.
+
+Há pouco dado medido. No total, 34 pares estudo--categoria foram codificados: 12 como medidos (M), 1 como percepção de especialistas (P) e 21 como afirmados (A). Só 4 estudos produzem dados próprios sobre segurança. O estudo de Lourenço et al.~\cite{lourenco2023}, que combina uma busca de CVEs em 21 plataformas (nem todas com registros) e seis entrevistas, aponta XSS (CWE-79), injeção de SQL (CWE-89) e CSRF (CWE-352) como as três principais do ponto de vista da plataforma; do ponto de vista do desenvolvedor, controle de acesso (CWE-284), lógica de negócio (CWE-840) e injeções; e, para \textit{plugins}, componentes personalizados, vazamento de dados (CWE-200) e acesso não autorizado (CWE-285). O experimento de Kothapalli e Vuppu~\cite{kothapalli2026} mediu 6 contornos em 140 prompts adversariais contra políticas de segurança por linha do banco (RLS): 3 de 50 por injeção de SQL por linguagem natural, 1 de 20 por escalada de privilégio, 2 de 40 por exposição de dado sensível e nenhum de 30 por exfiltração. A análise de Ihirwe et al.~\cite{ihirwe2022} de 17 plataformas para IoT mostrou que a segurança é a característica menos atendida da ISO/IEC 25010, com suporte médio de 5,5\% nas plataformas dirigidas por modelos e de 36,7\% nas LCDPs.
+
+Os pilares da hipótese do grupo aparecem, mas com apoio desigual. Controle de acesso tem três estudos com dado medido, validação de entrada e injeção têm dois e criptografia tem um. O estudo de Wepper e Schlackl~\cite{wepper2025} é o único com observação organizacional direta (42 projetos de \textit{citizen development} em um banco, de 2022 a 2025), mas os riscos de vazamento e escalabilidade que apresenta vêm da literatura. Nenhum estudo mede com que frequência aplicações construídas por \textit{citizen developers} contêm cada tipo de vulnerabilidade.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{RQ1: riscos por categoria. Todos: estudos que reportam; Med.: estudos com dado medido (M); $\geq$0,50 e $\geq$0,75: estudos que reportam entre os de nota de QA mínima indicada.}
+\label{tab:riscos}
+\input{tabelas/riscos}
+\end{table}
+
+\subsection{RQ2: fatores associados}
+A Tabela~\ref{tab:fatores} mostra que o fator mais citado é a falta de conhecimento ou experiência em segurança do desenvolvedor (6 estudos), mas nenhum o mede; um estudo o registra como percepção de especialistas~\cite{kass2023} e cinco o afirmam. No eixo organizacional, \textit{shadow IT} e falta de supervisão (4) e falta de governança, políticas e treinamento (4) são os mais frequentes. Wepper e Schlackl~\cite{wepper2025} observam que projetos fora das barreiras da TI contornam as proteções e que a autonomia de \textit{deploy} concedida aos \textit{citizen developers} em 2024 obrigou a criar uma etapa de aprovação. No ranking de especialistas de Käss et al.~\cite{kass2023} (17 especialistas, três rodadas de Delphi), o medo de riscos de segurança, conformidade e privacidade e a falta de governança ficaram na metade superior dos inibidores de adoção em todas as rodadas. No eixo da plataforma, os dois estudos com dado medido são o de CVEs~\cite{lourenco2023} e o de qualidade de plataformas~\cite{ihirwe2022}; o primeiro descreve \textit{plugins} personalizados com poucos recursos de segurança e sem documentação.
+
+Dois resultados merecem destaque. Primeiro, o \textit{citizen developer} é foco central em apenas dois dos dez estudos. Segundo, nenhum estudo compara a ocorrência de vulnerabilidades entre \textit{citizen developers} e desenvolvedores profissionais, de modo que o vínculo causal entre perfil e vulnerabilidade, que sustenta a pergunta da revisão, é afirmado e não testado.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{RQ2: fatores associados à introdução de vulnerabilidades (mesmas colunas da Tabela~\ref{tab:riscos}).}
+\label{tab:fatores}
+\input{tabelas/fatores}
+\end{table}
+
+\subsection{RQ3: estratégias de mitigação e evidência de eficácia}
+A Tabela~\ref{tab:mitigacoes} agrupa as estratégias. As mais frequentes são os controles nativos de acesso e dados (5 estudos: RLS, RBAC, mascaramento, DLP e cofre de credenciais), a auditoria e rastreabilidade (4), a governança com processo DevSecOps (3), o Centro de Excelência e o treinamento (3) e a criptografia e dessensibilização (3).
+
+A evidência de eficácia é fraca. O único estudo que mede se uma mitigação bloqueia ataques é o de Kothapalli e Vuppu~\cite{kothapalli2026}, com RLS, VPD e mascaramento bloqueando 95,7\% dos 140 prompts adversariais (6 contornos, mais frequentes com prompts ofuscados), em ambiente controlado e, nas demais medições do estudo, com amostra de 12 desenvolvedores. O processo de Wepper e Schlackl~\cite{wepper2025} foi avaliado por adoção (5 projetos em 2022, 12 em 2023, 25 em 2024 e mais de 50 previstos para 2025, com o mesmo time de três pessoas), e não por vulnerabilidades evitadas. A ferramenta de Khalfaoui et al.~\cite{khalfaoui2025} embute verificação SAST, de dependências, de segredos, de imagens e de IaC em um \textit{pipeline}, mas mede só a cobertura de requisitos não funcionais (100\% contra 33\% da implementação manual em 8 horas, com equipes assimétricas). Os dois estudos de dessensibilização e criptografia~\cite{cui2023,huang2022} relatam ganhos de desempenho, não de segurança, e têm qualidade baixa e média. O texto de Piridi et al.~\cite{piridi2025} recomenda DLP, auditoria, Centro de Excelência e padrões de IA responsável, mas não descreve como testou essas medidas.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{RQ3: estratégias de mitigação. Aval.: estudos que avaliaram empiricamente a estratégia (adoção ou desempenho, não necessariamente a eficácia contra vulnerabilidades).}
+\label{tab:mitigacoes}
+\input{tabelas/mitigacoes}
+\end{table}
+
+\subsection{RQ4: métodos, níveis de evidência e lacunas}
+Os métodos são variados (Seção 4.2), e a evidência é majoritariamente de nível 3, com amostras pequenas: 12 desenvolvedores e 20 analistas no experimento~\cite{kothapalli2026}, 6 entrevistas na análise de CVEs~\cite{lourenco2023} e 17 especialistas no Delphi~\cite{kass2023}. Os estudos de maior nota de QA são o de qualidade de plataformas (0,93)~\cite{ihirwe2022}, o Delphi (1,00)~\cite{kass2023}, o experimento (0,79)~\cite{kothapalli2026} e a ferramenta FSMicroGenerator (0,79)~\cite{khalfaoui2025}; dois desses (Delphi e plataformas) tratam segurança como um entre vários temas. Identificamos as seguintes lacunas:
+\begin{enumerate}[nosep]
+  \item nenhum estudo mede a taxa de vulnerabilidades em aplicações construídas por \textit{citizen developers} em ambiente real;
+  \item nenhum compara \textit{citizen developers} com desenvolvedores profissionais;
+  \item as mitigações são avaliadas por adoção ou desempenho, e só uma por bloqueio de ataques;
+  \item não há replicações, ensaios randomizados nem estudos comparativos em campo (níveis 1 e 2 vazios);
+  \item o risco de IA é medido em um único estudo.
+\end{enumerate}
+
+\subsection{RQ5: riscos adicionais de IA no desenvolvimento}
+Só dois estudos tratam IA no desenvolvimento como objeto de análise de risco. Kothapalli e Vuppu~\cite{kothapalli2026} avaliam o recurso Select AI do Oracle APEX, que converte linguagem natural em SQL, e medem uma taxa de alucinação de 4,2\% (referência a coluna ou tabela inexistente), contornos por prompts ofuscados e uma recusa pelos modelos de linguagem acima de 98\% em pedidos explicitamente maliciosos. Piridi et al.~\cite{piridi2025} apontam viés, opacidade das decisões, privacidade e falta de responsabilização em fluxos de IA criados por usuários não técnicos, e recomendam padrões de IA responsável, explicabilidade e humano no laço, sem evidência própria. Khalfaoui et al.~\cite{khalfaoui2025} citam o risco de código gerado por IA com falhas de segurança como motivo para usar geração determinística por \textit{templates}. Os estudos de Wepper e Schlackl~\cite{wepper2025} e de Horsky e Saghiri~\cite{horsky2026} só mencionam IA. A resposta à RQ5 é, portanto, provisória: há indícios de riscos específicos (alucinação, injeção semântica de prompts, viés e opacidade), com uma única medição.
+
+\section{Discussão}
+\textbf{O que os dados sustentam.} A literatura incluída aponta os mesmos pilares da hipótese do grupo (controle de acesso, validação de entrada, proteção de dados), mas a evidência de que esses problemas decorrem do perfil \textit{citizen developer} é indireta. Os dados medidos tratam de plataformas, CVEs, consultas geradas por IA e suporte a características de qualidade, e não de aplicações escritas por não especialistas. Por isso a hipótese não é confirmada nem refutada por esta revisão; o que ela mostra é uma lacuna.
+
+\textbf{Sensibilidade.} Excluir os dois estudos de peso baixo reduz as contagens, mas não muda o quadro: exposição e vazamento de dados continua como a categoria mais frequente (5 de 8 estudos), e com o corte de 0,75 (5 estudos) ela empata com controle de acesso e injeção (3 cada). Conformidade e governança cai de 5 para 2 nesse corte, o que sugere que esse achado depende de estudos de qualidade média ou baixa.
+
+\textbf{Implicações para a fase 2.} O estudo de campo pode partir de um \textit{checklist} derivado desta síntese: controle de acesso e mascaramento de dados no nível da plataforma; validação de entradas, inclusive em consultas geradas por IA; aprovação e revisão técnica antes do \textit{deploy}; gestão do ciclo de vida e da propriedade dos aplicativos; auditoria; verificação de \textit{plugins} e componentes de terceiros; e política de uso de IA. O estudo de campo também pode tratar a lacuna 2 ao coletar dados de aplicações escritas por profissionais e por não profissionais na mesma organização.
+
+\section{Ameaças à validade e desvios do protocolo}\label{sec:ameacas}
+\begin{description}[nosep,leftmargin=1.2em]
+  \item[Base única.] Só a IEEE Xplore foi consultada. O estudo de Lourenço et al., encontrado por \textit{snowballing}, não está nela, e outros estudos relevantes de ACM, Springer ou IARIA podem faltar. A busca usou o campo \textit{All Metadata}, que é mais amplo do que título, resumo e palavras-chave.
+  \item[Diferença entre 217 e 204.] Não investigamos a diferença entre os resultados exibidos e exportados.
+  \item[Pré-triagem por IA sem conferência humana.] A triagem 1 adotou a proposta do modelo, sem Kappa entre revisores humanos. Estudos excluídos por engano nessa etapa só seriam recuperados pelo \textit{snowballing}. A conferência humana de uma amostra, com Kappa mínimo de 0,61, é etapa futura.
+  \item[Avaliação de qualidade e extração por IA.] As notas, os níveis de evidência e os códigos M, P e A são propostas pré-preenchidas, sem conferência por segundo revisor. O estudo de Piridi et al.~\cite{piridi2025} tem CI4 duvidoso e pode sair da síntese.
+  \item[\textit{Snowballing} incompleto.] Foi feita a iteração 1 do \textit{backward}. Faltam o \textit{forward snowballing}, a iteração 2 a partir do estudo novo, a verificação de 16 resumos, a leitura de um capítulo de livro inacessível e a decisão sobre um candidato indexado na IEEE (\textit{Low Code Backend As A Service Platform}). Isso fere a regra de parada do protocolo, e estudos elegíveis podem estar ausentes.
+  \item[Conjunto de controle em parte circular.] Nove dos dez estudos de controle saíram da própria busca. A sensibilidade independente fica limitada a um candidato pendente.
+  \item[Hierarquia de evidência.] A hierarquia do protocolo não cobre estudos de caso sem comparação nem análises de CVEs; o nível 3 foi atribuído a esses casos por convenção.
+  \item[Corpus pequeno e heterogêneo.] Com dez estudos de desenhos distintos, as contagens por categoria descrevem a literatura, mas não permitem inferência estatística. Os códigos M, P e A dependem de interpretação do revisor.
+  \item[Janela temporal.] A janela (2022--2026) e o idioma (inglês e português) excluem trabalhos anteriores. O ano de 2024 não tem estudos incluídos, o que pode refletir a base única.
+\end{description}
+
+\section{Conclusão}
+Esta RSL incluiu 10 estudos de 2022 a 2026 sobre segurança em plataformas LCNC. Exposição e vazamento de dados, conformidade e governança e controle de acesso são os riscos mais citados, mas só 4 estudos medem algo sobre segurança, só 2 tratam o \textit{citizen developer} como foco, e a eficácia de uma mitigação foi medida em um estudo. Para pesquisadores, a lacuna mais importante é a ausência de estudos comparando \textit{citizen developers} e profissionais em aplicações reais. Para profissionais, a síntese oferece um catálogo de riscos e de controles, com a ressalva de que a maior parte é afirmada e não testada. Como trabalho futuro, completaremos o \textit{snowballing}, faremos a conferência humana da triagem, da qualidade e da extração (com Kappa) e conduziremos a fase 2: um estudo de caso em empresas e um guia de desenvolvimento seguro, reavaliado depois de um tempo.
+
+\section*{Disponibilidade dos dados}
+O pacote de replicação está em \url{\repourl}. Ele contém o protocolo, a string de busca e os registros exportados, as planilhas de triagem e de \textit{snowballing}, os formulários de qualidade e de extração, os \textit{scripts} que geram as tabelas deste artigo e um \textit{README} com a ordem de reprodução.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+\end{document}
