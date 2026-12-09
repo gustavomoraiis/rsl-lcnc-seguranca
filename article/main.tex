@@ -95,7 +95,7 @@ Cada estudo recebeu sete questões de qualidade (QA1 a QA7: objetivos, contexto,
 O formulário de extração separa o que o autor reporta do que o revisor infere. Os riscos foram enquadrados no MITRE CWE~\cite{cwe} e no OWASP Top 10~\cite{owasp2021} quando havia correspondência. Em cada categoria de risco ou fator, um código registra a natureza do dado: \textbf{M}, medido ou observado nos dados do próprio estudo; \textbf{P}, percepção de especialistas coletada pelo estudo; \textbf{A}, afirmado ou citado, sem dados próprios. Para mitigações, \textbf{E} indica avaliação empírica no estudo (de adoção ou desempenho, não necessariamente de eficácia contra vulnerabilidades), \textbf{P} proposta sem avaliação e \textbf{C} recomendação baseada em literatura ou opinião. A síntese é descritiva e temática, sem meta-análise, porque os desenhos e as métricas são heterogêneos.
 
 \subsection{Uso de IA no processo}
-Um modelo de linguagem fez a pré-triagem da triagem 1 e pré-preencheu a avaliação de qualidade e a extração. Esses preenchimentos são propostas: a conferência de cada linha por um segundo revisor humano é etapa futura. O modelo, a versão e as instruções devem constar no pacote de replicação.
+Um modelo de linguagem fez a pré-triagem da triagem 1 e pré-preencheu a avaliação de qualidade e a extração. Esses preenchimentos são propostas: a conferência de cada linha por um segundo revisor humano é etapa futura. O modelo usado nas duas etapas foi o Claude Opus 5.5 (Anthropic). O pacote de replicação registra o modelo e a versão; da pré-triagem, porém, não foram guardados a data exata, os parâmetros nem as instruções (\textit{prompts}).
 
 \section{Resultados}
 \subsection{Seleção dos estudos}
