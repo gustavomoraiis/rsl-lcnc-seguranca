@@ -1,0 +1,15 @@
+# LaTeX
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Python
+__pycache__/
+
+# Metadados do Windows ao copiar para o WSL
+*:Zone.Identifier
