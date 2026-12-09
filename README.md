@@ -40,8 +40,10 @@ Dependências: Python 3 com `openpyxl` e `pandas`; LaTeX com `babel` (português
 
 | Etapa | Modelo e versão | Data | Parâmetros | Prompts |
 |---|---|---|---|---|
-| Pré-triagem (triagem 1) | **PREENCHER** | **PREENCHER** | **PREENCHER** | **PREENCHER** |
-| Pré-preenchimento de QA e extração | Claude (Anthropic); **CONFIRMAR versão** | nov.–dez. 2026 | padrão da interface | Leitura dos PDFs e preenchimento dos formulários; justificativas em `extraction/notas_de_extracao.md` |
+| Pré-triagem (triagem 1) | Claude Opus 5.5 (Anthropic) | não registrada (a planilha foi gerada em 6/11/2026) | não registrados | não registrados |
+| Pré-preenchimento de QA e extração | Claude Opus 5.5 (Anthropic) | nov.–dez. 2026 | padrão da interface | Leitura dos PDFs e preenchimento dos formulários; justificativas em `extraction/notas_de_extracao.md` |
+
+Na pré-triagem, a data exata, os parâmetros e os prompts não foram guardados na hora. A aba "Pré-triagem Claude" de `screening/Triagem_RSL_LCNC.xlsx` registra só que a proposta foi "feita por Claude" a partir do título, do resumo e das palavras-chave, aplicando os critérios da aba Critérios de forma liberal. O modelo e a versão foram informados depois pelos autores.
 
 ## Como citar
 
